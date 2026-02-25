@@ -1,0 +1,20 @@
+Hello world, this is a test file.
+The quick brown fox jumps over the lazy dog.
+foo bar baz hello there.
+Testing the HEllo pattern in different cases.
+This line does not contain the keyword.
+Another example line with Hello and some text.
+Foobar and barfoo are tricky examples.
+Do not match this line when using invert.
+Check how hello123 behaves with fixed search.
+Sample text for context testing before and after.
+The last line contains (h)?ellO pattern literally.
+HELLO WORLD is in uppercase.
+This is an example of multiple words per line.
+Testing line numbering with line numbers.
+A line with Hello in the middle of words.
+Some lines are simple, others are complex and long.
+The end of the file has the word hello.
+
+
+
